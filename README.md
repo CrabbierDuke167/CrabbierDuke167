@@ -63,19 +63,35 @@
 
 <br />
 
-<h2>Currently Building</h2>
+<h2 align="center">Live Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/CrabbierDuke167/TinasheSLM">
+  <a href="https://gotplayed.netlify.app/">
     <img
-      src="https://img.shields.io/badge/TinasheSLM-v0.0.1-d8c84a?style=for-the-badge&labelColor=141414"
-      alt="Currently Building: TinasheSLM"
+      src="https://img.shields.io/badge/LIVE-GotPlayed-ff3b5c?style=for-the-badge&labelColor=121212"
+      alt="GotPlayed"
+    />
+  </a>&nbsp;
+  <a href="https://auroramp3.netlify.app/">
+    <img
+      src="https://img.shields.io/badge/LIVE-AuroraMP3-38bdf8?style=for-the-badge&labelColor=121212"
+      alt="AuroraMP3"
+    />
+  </a>&nbsp;
+  <a href="https://divine-morsels.netlify.app/">
+    <img
+      src="https://img.shields.io/badge/LIVE-Divine_Morsels-f59e0b?style=for-the-badge&labelColor=121212"
+      alt="Divine Morsels"
     />
   </a>
 </p>
 
 <p align="center">
-  <sub>Tiny music-focused Small Language Model built from scratch in Python</sub>
+  <sub>
+    <a href="https://gotplayed.netlify.app/">GotPlayed</a> — Free movies site &nbsp;|&nbsp;
+    <a href="https://auroramp3.netlify.app/">AuroraMP3</a> — Music player UI &nbsp;|&nbsp;
+    <a href="https://divine-morsels.netlify.app/">Divine Morsels</a> — Bible fortune cookie
+  </sub>
 </p>
 
 <br />
